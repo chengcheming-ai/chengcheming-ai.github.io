@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chengcheming-ai.github.io/sitemap.xml
+Sitemap: https://chengcheming-ai.github.io/zhu-zai-shen-pang/sitemap-pages.xml
+Sitemap: https://chengcheming-ai.github.io/labor-calculator/sitemap-pages.xml
+Sitemap: https://chengcheming-ai.github.io/interval-timer/sitemap-pages.xml
